@@ -2,7 +2,7 @@
   "name": "@busymate/identity-check",
   "version": "0.2.2",
   "description": "Check a Busymate AI identity integration from a clean machine: issuer JWKS, mint endpoint, login_url prompt=none, framing headers, SameSite cookies and the connector actor round trip.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/serebano/busymate-ai-sdk-verify.git", "directory": "packages/identity-check" },
   "homepage": "https://busymate.ai/docs/guides/identity-troubleshooting",
   "bugs": { "url": "https://github.com/serebano/busymate-ai-sdk-verify/issues" },

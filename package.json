@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.2.2",
   "description": "Workspace for @busymate/ai-verify and @busymate/identity-check",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "workspaces": ["packages/*"],
   "engines": { "node": ">=18" },
