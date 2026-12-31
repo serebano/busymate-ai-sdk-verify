@@ -1,5 +1,13 @@
 # Busymate AI verify — 0.2.2
 
+## What it is for
+
+This repository is for developers of the **server behind a Busymate AI assistant**. When a signed-in customer asks something only your own systems can answer, such as the state of an order, Busymate AI calls your server. The code here lets your server check that the call is genuine and which customer it is for.
+
+It has no chat in it. To show the chat in your product, use one of the SDKs listed under [Part of Busymate AI](#part-of-busymate-ai).
+
+## What is in it
+
 Official customer-side verification of the Busymate AI **connector actor token** (`bmai.actor/3`, contract `bmai-identity` 2.0.0), plus a CLI that checks your whole identity integration from a clean machine.
 
 When a signed-in customer asks your assistant for something only your account tools can answer, Busymate calls your MCP server or API with a short-lived, ES256-signed token that says "Busymate verified this person as `sub`". You verify it and act as that user. No shared secret, no second login, no "Authorize" card.
@@ -103,3 +111,18 @@ node scripts/sync-vectors.mjs --check
 Releases: push a tag equal to the package version after `sdk-check` is green on `main`. `release.yml` creates the GitHub release with tarballs and `SHA256SUMS`, then publishes both packages to npm with the `NPM_TOKEN` secret. CI runs only on our own runners (k3s `ci-sdk-verify`), never GitHub-hosted; npm provenance and trusted publishing need a GitHub-hosted runner, so releases since 2026-11-04 carry no provenance statement.
 
 Status: pre-1.0. The token format is fixed by the contract; the package API may still change in 0.x.
+
+## Part of Busymate AI
+
+[Busymate AI](https://busymate.ai?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-sdk-verify) gives a business its own AI assistant. It answers customers on the website, in messaging apps, by email and inside the business's own apps, and hands over to a person when one is needed. The product itself is closed source; these are its public repositories:
+
+- **Start here:** [busymate-ai](https://github.com/serebano/busymate-ai), with what the product is, issues and discussions
+- **SDKs:** [Web](https://github.com/serebano/busymate-ai-sdk-web) · [iOS](https://github.com/serebano/busymate-ai-sdk-ios) · [Android](https://github.com/serebano/busymate-ai-sdk-android) · [macOS](https://github.com/serebano/busymate-ai-sdk-macos) · [Windows](https://github.com/serebano/busymate-ai-sdk-windows) · [Linux](https://github.com/serebano/busymate-ai-sdk-linux) · [Electron](https://github.com/serebano/busymate-ai-sdk-electron) · [Tauri](https://github.com/serebano/busymate-ai-sdk-tauri) · **Verify** (this one)
+- **Plugins for AI apps:** [Claude](https://github.com/serebano/busymate-ai-plugin-anthropic) · [ChatGPT and Codex](https://github.com/serebano/busymate-ai-plugin-openai)
+- **Integrations and apps:** [Shopify app](https://github.com/serebano/busymate-ai-connector-shopify) · [Desktop app downloads](https://github.com/serebano/busymate-ai-desktop)
+
+[Documentation](https://busymate.ai/docs?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-sdk-verify) · [SDK overview](https://busymate.ai/docs/guides/sdks?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-sdk-verify) · [Report a problem](https://github.com/serebano/busymate-ai/issues/new/choose)
+
+## License
+
+[MIT](LICENSE)

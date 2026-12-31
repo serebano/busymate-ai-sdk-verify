@@ -2,7 +2,7 @@
   "name": "@busymate/ai-verify",
   "version": "0.2.2",
   "description": "Verify the Busymate AI connector actor token (bmai.actor/3, ES256 + JWKS) in your MCP server or API. Node >=18 and Deno.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/serebano/busymate-ai-sdk-verify.git", "directory": "packages/ai-verify" },
   "homepage": "https://busymate.ai/docs/guides/identity-backend-signing",
   "bugs": { "url": "https://github.com/serebano/busymate-ai-sdk-verify/issues" },
